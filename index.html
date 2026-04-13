@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnakeMania - Ek Gaming Katha</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="body">
+        <div class="scene">
+            <div class="ambient ambient-left"></div>
+            <div class="ambient ambient-right"></div>
+            <header class="hud">
+                <div class="brand">
+                    <p class="eyebrow">Arcade Snake</p>
+                    <h1>SnakeMania</h1>
+                    <p class="subtitle">Eat, grow, survive the maze, and climb levels.</p>
+                </div>
+                <div class="stats">
+                    <div class="stat-card">
+                        <span class="stat-label">Score</span>
+                        <span id="scoreBox" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Best</span>
+                        <span id="hiscoreBox" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Level</span>
+                        <span id="levelBox" class="stat-value">1</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Lives</span>
+                        <span id="livesBox" class="stat-value">3</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Streak</span>
+                        <span id="streakBox" class="stat-value">x1</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Mode</span>
+                        <span id="modeBox" class="stat-value">Classic</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-label">Snake</span>
+                        <span id="snakeBox" class="stat-value">Cobra</span>
+                    </div>
+                    <div class="stat-card status-card">
+                        <span class="stat-label">Status</span>
+                        <span id="statusBox" class="stat-value">Press any arrow key to start</span>
+                    </div>
+                </div>
+            </header>
+
+            <main class="game-shell">
+                <div class="board-frame">
+                    <div id="board"></div>
+                    <div id="overlay" class="overlay visible">
+                        <div class="overlay-card">
+                            <p class="overlay-kicker">Ready to play</p>
+                            <h2>Control the snake</h2>
+                            <p>Use Arrow keys or WASD. Press P to pause, R to restart.</p>
+                            <div class="settings-grid">
+                                <label class="selector-group">
+                                    <span>Game mode</span>
+                                    <select id="modeSelect">
+                                        <option value="classic">Classic</option>
+                                        <option value="survival">Survival</option>
+                                        <option value="zen">Zen</option>
+                                    </select>
+                                </label>
+                                <label class="selector-group">
+                                    <span>Snake type</span>
+                                    <select id="snakeTypeSelect">
+                                        <option value="cobra">Cobra</option>
+                                        <option value="python">Python</option>
+                                        <option value="viper">Viper</option>
+                                        <option value="boa">Boa</option>
+                                    </select>
+                                </label>
+                            </div>
+                            <button id="startButton" type="button" class="action-button">Start Game</button>
+                        </div>
+                    </div>
+                </div>
+
+                <section class="controls-panel">
+                    <div>
+                        <h3>How it works</h3>
+                        <ul>
+                            <li>Every 5 points increases the level and speed.</li>
+                            <li>Each level adds new obstacles to the board.</li>
+                            <li>Eat quickly to build streak and multiply points.</li>
+                            <li>Golden food appears briefly for high bonus points.</li>
+                            <li>Collisions cost a life. Survive all lives for long runs.</li>
+                            <li>Choose mode and snake type before each run.</li>
+                        </ul>
+                    </div>
+                    <div class="key-grid">
+                        <span>Arrow / WASD</span>
+                        <span>Move</span>
+                        <span>P</span>
+                        <span>Pause</span>
+                        <span>R</span>
+                        <span>Restart</span>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="js/index.js"></script>
+</body>
+</html>
